@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <div class="logo">E</div>
+        <nav>
+            <ul>
+                <li><a href="#static">Static</a></li>
+                <li><a href="#relative">Relative</a></li>
+                <li><a href="#absolute">Absolute</a></li>
+                <li><a href="#fixed">Fixed</a></li>
+                <li><a href="#sticky">Sticky</a></li>
+                <li><a href="#z-index">Z-Index</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="position">
+            <h1>Position</h1>
+            <div class="position-boxes">
+                <div class="box absolute">absolute</div>
+                <div class="box relative">relative</div>
+                <div class="box absolute">absolute</div>
+                <div class="box relative">relative</div>
+            </div>
+        </section>
+
+        <section id="information">
+            <h1>Information</h1>
+            <div class="info-box">
+                <div class="box static">Static</div>
+                <p>Position default hali static. Bu durumda top, left, right, bottom, z-index çalışmaz.</p>
+            </div>
+            <div class="info-box">
+                <div class="box relative">Relative</div>
+                <p>Relative konumda kutu, diğer öğelerle ilişkili olarak hareket eder.</p>
+            </div>
+            <div class="info-box">
+                <div class="box absolute">Absolute</div>
+                <p>Absolute konumda kutu, en yakın position değeri olan kutuya göre yerleşir.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 CSS Positioning</p>
+        </div>
+    </footer>
+</body>
+</html>
